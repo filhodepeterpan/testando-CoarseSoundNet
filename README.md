@@ -69,7 +69,7 @@ Os melhores desempenhos vieram de sons longos e estáveis, como a geofonia do ma
 > Janelas `.nan` no `results.yaml` indicam trechos sem áudio (arquivo mais curto que 90 s).
 
 ## Créditos
-Abaixo, credito os desenvolvedores do CourseSoundNet, aplicando a licença e direitos autorais, além da referenciação do artigo original do projeto.
+Abaixo, credito os desenvolvedores do CoarseSoundNet, aplicando a licença e direitos autorais, além da referenciação do artigo original do projeto.
 
 **Repositório do modelo**
 ```
